@@ -28,7 +28,7 @@ BeyondTheCode/
 
 | # | Problem | Topic | Difficulty | Status |
 |---|---|---|---|---|
-| 01 | Reverse a Number | Loops, arithmetic | Easy | In progress |
+| 01 | Reverse a Number | Loops, arithmetic | Easy | Completed |
 
 ## Workflow
 
