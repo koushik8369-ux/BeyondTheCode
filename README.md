@@ -26,9 +26,16 @@ BeyondTheCode/
 
 ## Challenges
 
-| # | Problem | Topic | Difficulty | Status |
+| # | Problem | Topics Covered | Difficulty | Status |
 |---|---|---|---|---|
-| 01 | Reverse a Number | Loops, arithmetic | Easy | Completed |
+| 01 | Reverse a Number | Loops, arithmetic, negative numbers, integer overflow, palindrome checking | Easy | Completed |
+
+## Problem 01 – Learning Levels
+
+1. Reverse a positive number using arithmetic and loops.
+2. Extend the solution to support negative numbers.
+3. Handle integer overflow safely using `long` for intermediate calculations.
+4. Check whether the original number is a palindrome.
 
 ## Workflow
 
