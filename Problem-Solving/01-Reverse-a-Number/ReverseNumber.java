@@ -9,20 +9,34 @@ public class ReverseNumber {
         System.out.print("Enter a number: ");
         int num = sc.nextInt();
 
-        int reverse = 0;
-        int sign = num < 0 ? -1 : 1;
+        long value = num;
+        long reverse = 0;
 
-        num = Math.abs(num);
+        int sign = value < 0 ? -1 : 1;
 
-        while (num > 0) {
-            int digit = num % 10;
+        if (value < 0) {
+            value = -value;
+        }
+
+        while (value > 0) {
+
+            long digit = value % 10;
+
             reverse = reverse * 10 + digit;
-            num = num / 10;
+
+            value = value / 10;
         }
 
         reverse = reverse * sign;
 
-        System.out.println("Reversed number: " + reverse);
+        if (reverse > Integer.MAX_VALUE ||
+            reverse < Integer.MIN_VALUE) {
+
+            System.out.println("Integer overflow! Reversed number is too large.");
+
+        } else {
+            System.out.println("Reversed number: " + reverse);
+        }
 
         sc.close();
     }
