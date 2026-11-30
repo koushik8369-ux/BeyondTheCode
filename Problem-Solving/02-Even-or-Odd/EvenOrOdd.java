@@ -5,6 +5,9 @@ public class EvenOrOdd {
 
         Scanner sc = new Scanner(System.in);
 
+        int evenCount = 0;
+        int oddCount = 0;
+
         System.out.print("How many numbers? ");
         int count = sc.nextInt();
 
@@ -14,11 +17,14 @@ public class EvenOrOdd {
             int num = sc.nextInt();
 
             if (num % 2 == 0) {
-                System.out.println(num + " is Even");
+                evenCount++;
             } else {
-                System.out.println(num + " is Odd");
+                oddCount++;
             }
         }
+
+        System.out.println("Total Even numbers: " + evenCount);
+        System.out.println("Total Odd numbers: " + oddCount);
 
         sc.close();
     }
